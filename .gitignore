@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Las grabaciones contienen datos de voluntarios: no se suben
+capturas/*
+!capturas/.gitkeep

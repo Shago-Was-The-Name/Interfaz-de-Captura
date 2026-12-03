@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Interfaz (simulado)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/software/interfaz_gui.py",
+      "args": ["--simulate", "--out", "${workspaceFolder}/capturas"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Interfaz (ESP32)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/software/interfaz_gui.py",
+      "args": ["--port", "COM3", "--sujeto", "S01", "--out", "${workspaceFolder}/capturas"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
