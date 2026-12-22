@@ -16,6 +16,14 @@
       "program": "${workspaceFolder}/software/interfaz_gui.py",
       "args": ["--port", "COM3", "--sujeto", "S01", "--out", "${workspaceFolder}/capturas"],
       "console": "integratedTerminal"
+    },
+    {
+      "name": "Interfaz con métricas (simulado)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/software/interfaz_gui_metricas.py",
+      "args": ["--simulate", "--out", "${workspaceFolder}/capturas"],
+      "console": "integratedTerminal"
     }
   ]
 }
